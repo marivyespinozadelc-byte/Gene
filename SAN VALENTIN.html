@@ -1,0 +1,31 @@
+
+<body>
+
+  <script>
+    for (let i = 0; i < 20; i++) {
+      let heart = document.createElement('div');
+      heart.className = 'heart-bg';
+      heart.innerHTML = '❤';
+      heart.style.left = Math.random() * 100 + 'vw';
+      heart.style.animationDuration = (Math.random() * 3 + 3) + 's';
+      heart.style.fontSize = (Math.random() * 20 + 10) + 'px';
+      document.body.appendChild(heart);
+    }
+  </script>
+
+  <div class="card">
+    <h1>Génesis ¿Quieres ser mi San Valentín?</h1>
+    <div class="buttons">
+      <button class="btn" onclick="celebrar()">¡Sí!</button>
+      <button class="btn" onclick="celebrar()">¡Sí!</button>
+    </div>
+  </div>
+
+  <script>
+    function celebrar() {
+      alert("Gracias amorcito, ❤️ Te AMoOoOo.");
+    }
+  </script>
+</body>
+
+</html>
